@@ -1,0 +1,5 @@
+{
+  "name": "우리말 글자야구",
+  "description": "A Number Baseball style word game where users guess Korean words based on strikes and balls feedback, tailored for elementary school level.",
+  "requestFramePermissions": []
+}
